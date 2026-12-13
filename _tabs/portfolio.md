@@ -54,6 +54,22 @@ _Built for Final Year Project (FYP)_
 <!-- 🔗 [Live Documentation](https://amcaqt.github.io/posts/competition-registration-system)  
 📂 [Source Code on GitHub](https://github.com/AmcaQt/Competition-Registration-System) -->
 
+### R00T1NE (In Progress)
+A personal reminder app for Android that helps me stay on top of daily habits like drinking water, doing TryHackMe labs, working out and studying cybersecurity. Built offline-first, so reminders still work without internet.
+Features include:
+- Custom quests that repeat daily, weekly, monthly or yearly
+- Water tracker with a daily goal
+- Streaks and XP with hacker ranks, from Script Kiddie up to T4R0T
+- Local notifications with Done and Snooze
+- Local SQLite database, no server needed
+- Terminal-style boot screen and neon UI
+
+Currently Still building
+
+_Built with Flutter • Personal Project_
+
+<!-- 📂 [Source Code on GitHub](https://github.com/AmcaQt/r00t1ne) -->
+
 ### Anjung Rezeki Form
 A static form hosted on Github to make registration to use Anjung Rezeki easier.
 Features:

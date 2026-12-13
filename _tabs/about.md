@@ -61,12 +61,12 @@ I love:
 
 | Room | Badge | Notes |
 |------|-------|-------|
-| Hash Cracker         | ![](hashcracker.svg) | Bruteforce power 💪 |
-| Security Awareness   | ![](securityawareness.svg) | Gotta know the basics |
-| Mr. Robot            | ![](mrrobot.svg) | fsociety approved |
-| Webbed               | ![](webbed.svg) | WWW expert in training |
-| 3 Million Legend     | ![](3million.svg) | Solved that legendary room |
-| Advent of Cyber 2024 | ![](aoc5.svg) | Ho ho hackin' 🎄 |
+| Hash Cracker         | ![Hash Cracker](hashcracker.svg) | Bruteforce power 💪 |
+| Security Awareness   | ![Security Awareness](securityawareness.svg) | Gotta know the basics |
+| Mr. Robot            | ![Mr Robot](mrrobot.svg) | fsociety approved |
+| Webbed               | ![Webbed](webbed.svg) | WWW expert in training |
+| 3 Million Legend     | ![3 Million](3million.svg) | Solved that legendary room |
+| Advent of Cyber 2024 | ![AoC5](aoc5.svg) | Ho ho hackin' 🎄 |
 
 ---
 
